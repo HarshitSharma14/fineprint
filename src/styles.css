@@ -115,7 +115,7 @@ button { cursor: pointer; }
 .clause-text strong { font-weight: 600; }
 .is-flagged .clause-id { color: var(--ink); font-weight: 600; }
 .margin { padding: 6px 22px 6px 20px; }
-.hl { color: inherit; border-radius: 2px; padding: 0 1px; background-repeat: no-repeat; background-size: 100% 100%;
+.hl { color: inherit; background-color: transparent; border-radius: 2px; padding: 0 1px; background-repeat: no-repeat; background-size: 100% 100%;
   animation: stroke 0.7s ease-out both; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .hl-high { background-image: linear-gradient(var(--hl-high), var(--hl-high)); text-decoration: underline;
   text-decoration-color: var(--pen); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
