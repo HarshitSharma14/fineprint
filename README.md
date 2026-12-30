@@ -2,6 +2,10 @@
 
 **An AI agent that reads the fine print of your contract, on your own AI account.** It flags the clauses that cost you, proves every quote against the contract, and drafts fairer wording you approve. A built-in benchmark then scores your own model against an answer key, so you can see whether ChatGPT, Claude or Gemini reads contracts better.
 
+**[Try it live](https://harshitsharma14.github.io/fineprint/)** · [See an example review](https://harshitsharma14.github.io/fineprint/#example)
+
+![FinePrint marking up an internship offer: risky words highlighted in each clause, with notes in the margin](docs/review.png)
+
 FinePrint is built on [AI Connect](https://github.com/tensorpass/aiconnect). The AI is the visitor's own ChatGPT, Claude, Gemini or OpenRouter account, reached through AI Wallet or a sign in on the page. FinePrint has **no server, no API key and no inference bill**, and the contract never leaves the page except in the chat the visitor's own account answers.
 
 ## What it does
